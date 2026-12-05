@@ -4,7 +4,7 @@ Cloudflare Workers (Free plan) at https://rundume.ch, static assets only (no ser
 
 ## Config
 
-- `nuxt generate` writes the site to `.output/public`. No `nitro.preset` needed.
+- `nuxt generate` writes the site to `.output/public`. `nitro.preset` is pinned to `static`: in Workers Builds Nitro would otherwise auto-detect `cloudflare-module`, skip `index.html` and override `wrangler.jsonc`.
 - `wrangler.jsonc`: Worker name `rundume-landingpage`, serves `.output/public`, unknown paths get `404.html`.
 - `public/_headers`: security headers and `X-Robots-Tag: noindex` for every file. `routeRules` headers don't apply to static files.
 - No variables. Build only: `NODE_VERSION=22`.

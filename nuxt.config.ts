@@ -5,4 +5,7 @@
 export default defineNuxtConfig({
 	compatibilityDate: "2025-07-15",
 	devtools: { enabled: true },
+	// Workers Builds would auto-detect cloudflare-module (a server Worker that
+	// skips index.html and overrides wrangler.jsonc). Keep it plain static
+	nitro: { preset: "static" },
 });
