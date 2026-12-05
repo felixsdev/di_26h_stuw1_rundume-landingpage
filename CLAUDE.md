@@ -1,1 +1,13 @@
+# Rundume landing page
+
+Branding-only landing page for the Rundume app (app.rundume.ch, separate repo). Static Nuxt 4 site (`nuxt generate`) on Cloudflare Workers at rundume.ch: [DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
+## Gotchas
+
+- Static only: no server routes, no runtime variables. Response headers (security, noindex until launch) live in `public/_headers`, not in `routeRules`.
+
 ## Workflow
+
+- Check the official docs ([DOCS.md](docs/DOCS.md)) for any API, config option or convention you're not sure of: these versions are newer than your training data.
+- Leave README.md as it is.
+- Commits: `type(scope): description`, imperative, lowercase, no period, ≤50 chars, title only, one change per commit. UI and CSS changes are `feat`, `style` is formatting only. Scopes: `ui` `config` `deps`; leave the scope out when none fits (`docs: …`, `chore: …`).

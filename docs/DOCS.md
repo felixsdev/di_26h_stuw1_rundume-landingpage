@@ -1,12 +1,9 @@
 # Documentation Links
 
 Nuxt: https://nuxt.com/docs
-Nuxt Supabase Module: https://supabase.nuxtjs.org
-Supabase: https://supabase.com/docs
-Tailwind CSS: https://tailwindcss.com/docs
-Cloudflare R2: https://developers.cloudflare.com/r2/
-aws4fetch: https://github.com/mhart/aws4fetch
-Nuxt i18n: https://i18n.nuxtjs.org/docs
-Vue I18n: https://vue-i18n.intlify.dev/guide/
+Nuxt prerendering (nuxt generate): https://nuxt.com/docs/getting-started/prerendering
 Cloudflare Workers: https://developers.cloudflare.com/workers/
-Nitro Cloudflare: https://v2.nitro.build/deploy/providers/cloudflare
+Workers static assets: https://developers.cloudflare.com/workers/static-assets/
+Workers static assets headers: https://developers.cloudflare.com/workers/static-assets/headers/
+Workers custom domains: https://developers.cloudflare.com/workers/configuration/routing/custom-domains/
+Wrangler configuration: https://developers.cloudflare.com/workers/wrangler/configuration/
