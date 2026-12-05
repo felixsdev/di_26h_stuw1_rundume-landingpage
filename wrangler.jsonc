@@ -1,0 +1,17 @@
+// Cloudflare Workers (rundume.ch), deployed by Workers Builds on every push
+// to main: npm run generate, then npx wrangler deploy. Static assets only, no
+// server code. Steps and dashboard settings: docs/DEPLOYMENT.md
+// Docs: https://developers.cloudflare.com/workers/static-assets/
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Must match the Worker's name in the dashboard
+	"name": "rundume-landingpage",
+	"compatibility_date": "2026-12-01",
+	// What `nuxt generate` writes. Unknown paths get 404.html (Nuxt writes it).
+	// Response headers: public/_headers
+	"assets": {
+		"directory": ".output/public",
+		"not_found_handling": "404-page",
+	},
+	"observability": { "enabled": true },
+}
