@@ -13,6 +13,12 @@ export default defineNuxtConfig({
 		head: {
 			htmlAttrs: { lang: "de-CH" },
 			title: "Rundume – Neue Leute treffen, beim Machen",
+			// Same icons as the app: public/favicon.ico and
+			// public/icons/apple-touch-icon.png, copied from di_26h_stuw1_rundume
+			link: [
+				{ rel: "icon", href: "/favicon.ico" },
+				{ rel: "apple-touch-icon", href: "/icons/apple-touch-icon.png" },
+			],
 			meta: [
 				{
 					name: "description",
