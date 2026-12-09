@@ -25,7 +25,7 @@ const points = [
 </script>
 
 <template>
-	<section id="erstellen" class="bg-paper">
+	<section id="erstellen">
 		<div
 			class="wrap flex flex-col-reverse items-start gap-14 py-18 md:py-24 xl:flex-row xl:items-center xl:gap-20 xl:py-30"
 		>

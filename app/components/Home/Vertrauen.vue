@@ -34,7 +34,7 @@ const cards = [
 </script>
 
 <template>
-	<section id="sicherheit">
+	<section id="sicherheit" class="bg-paper">
 		<div class="wrap py-18 md:py-24 xl:py-30">
 			<div
 				class="mx-auto flex max-w-190 flex-col items-center gap-4 text-center"
@@ -53,7 +53,7 @@ const cards = [
 					<component
 						:is="card.href ? 'a' : 'div'"
 						:href="card.href"
-						class="flex h-full flex-col gap-4 rounded-card bg-paper p-6"
+						class="flex h-full flex-col gap-4 rounded-card bg-cream p-6"
 						:class="
 							card.href &&
 							'hover-grow-card focus-visible:outline-2 focus-visible:outline-ink'

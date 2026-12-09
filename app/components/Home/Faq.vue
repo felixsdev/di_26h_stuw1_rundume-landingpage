@@ -28,7 +28,7 @@ const questions = [
 </script>
 
 <template>
-	<section id="faq" class="bg-paper">
+	<section id="faq">
 		<div
 			class="wrap flex flex-wrap items-start gap-x-20 gap-y-12 py-18 md:py-24 xl:py-30"
 		>
@@ -39,15 +39,15 @@ const questions = [
 				</p>
 			</div>
 
-			<!-- Figma component "FAQ-Eintrag" (Zu / Offen): cream cards on the
-			     paper section. One open at a time (same name), the first one open;
+			<!-- Figma component "FAQ-Eintrag" (Zu / Offen): paper cards on the
+			     cream section. One open at a time (same name), the first one open;
 			     the chevron turns -->
 			<div class="flex flex-[1_1_30rem] flex-col gap-3">
 				<details
 					v-for="(item, index) in questions"
 					:key="item.question"
 					name="faq"
-					class="group rounded-card bg-cream"
+					class="group rounded-card bg-paper"
 					:open="index === 0"
 				>
 					<summary

@@ -113,8 +113,8 @@
 }
 
 /* Type: the heading styles, everything else is plain text sizes
-   (styleguide "Type"). type-title: panel titles, the footer's name.
-   type-section: small headings (cards, FAQ questions, footer columns) */
+   (styleguide "Type"). type-title: panel titles.
+   type-section: small headings (cards, FAQ questions) */
 @utility type-title {
 	@apply font-display text-title font-bold text-ink;
 }

@@ -32,20 +32,22 @@ const columns: { title: string; items: { label: string; href?: string }[] }[] =
 </script>
 
 <template>
-	<!-- Paper, after the cream closing section. No divider line -->
-	<footer class="bg-paper">
+	<!-- Ink, right after the cream FAQ, text in cream and sand. No divider
+	     line -->
+	<footer class="bg-ink">
 		<div class="wrap space-y-12 pt-14 pb-12">
 			<div class="flex flex-wrap justify-between gap-12">
 				<div class="space-y-3">
-					<p class="type-title">Rundume</p>
-					<p class="text-lead text-muted">Neue Leute treffen, beim Machen.</p>
+					<!-- type-title's sizes, in cream (type-title itself is ink) -->
+					<p class="font-display text-title font-bold text-cream">Rundume</p>
+					<p class="text-lead text-sand">Neue Leute treffen, beim Machen.</p>
 				</div>
 				<div class="flex flex-wrap gap-x-18 gap-y-10">
 					<div v-for="column in columns" :key="column.title" class="space-y-1">
-						<h2 class="type-section">
+						<h2 class="font-display text-section font-bold text-cream">
 							{{ column.title }}
 						</h2>
-						<ul class="text-base text-muted">
+						<ul class="text-base text-sand">
 							<li
 								v-for="item in column.items"
 								:key="item.label"
@@ -54,7 +56,7 @@ const columns: { title: string; items: { label: string; href?: string }[] }[] =
 								<a
 									v-if="item.href"
 									:href="item.href"
-									class="flex min-h-11 items-center underline-offset-4 hover:text-ink hover:underline focus-visible:outline-2 focus-visible:outline-ink"
+									class="flex min-h-11 items-center underline-offset-4 hover:text-cream hover:underline focus-visible:outline-2 focus-visible:outline-cream"
 									>{{ item.label }}</a
 								>
 								<template v-else>{{ item.label }}</template>
@@ -63,7 +65,7 @@ const columns: { title: string; items: { label: string; href?: string }[] }[] =
 					</div>
 				</div>
 			</div>
-			<div class="flex flex-wrap justify-between gap-3 text-sm text-muted">
+			<div class="flex flex-wrap justify-between gap-3 text-sm text-sand">
 				<p>© 2026 Rundume · Luzern</p>
 				<p class="font-medium">Gemacht in Luzern</p>
 			</div>
