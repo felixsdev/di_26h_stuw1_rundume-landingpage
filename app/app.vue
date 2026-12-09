@@ -7,7 +7,6 @@
 		<HomeErstellen />
 		<HomeVertrauen />
 		<HomeFaq />
-		<HomeAbschluss />
 	</main>
 	<SiteFooter />
 </template>
