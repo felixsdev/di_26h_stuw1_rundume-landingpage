@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+/* Tokens and utilities from the app (di_26h_stuw1_rundume,
+   app/assets/css/main.css and docs/STYLEGUIDE.md), only the ones this page
+   uses, values unchanged. Change them there first, then here. Landing-only
+   additions are marked "Landing page" */
+@theme {
+	--color-*: initial;
+	/* The palette */
+	--color-cream: #f4edde; /* page background */
+	--color-paper: #fcf9f3; /* cards, light surfaces (no pure white anywhere) */
+	--color-sand: #e4d8c2; /* surfaces, icon tiles */
+	--color-line: #d9cab1; /* timeline dots, faded tag (no borders) */
+	--color-ink: #41362f; /* pen ink: text, titles, main action */
+	--color-muted: #5f5248; /* secondary text */
+	/* Blob colors (category icons, mood cards), the original fills of
+	   app/assets/icons/dots/ */
+	--color-coral: #f8bbaa;
+	--color-lavender: #cdbdf2;
+	--color-lilac: #ebc0e6;
+	--color-mint: #b8e6cb;
+	--color-peach: #ffcfa8;
+	--color-pink: #f7b7c8;
+	--color-sage: #c9ddb0;
+	--color-sky-blue: #aed6f1;
+	--color-vanilla: #fce7a2;
+	/* Type scale: title 32, intro 20, section and lead 18, body 15, small 13 */
+	--text-*: initial;
+	--text-sm: 0.8125rem;
+	--text-sm--line-height: 1.25rem;
+	--text-base: 0.9375rem;
+	--text-base--line-height: 1.5rem;
+	--text-lead: 1.125rem;
+	--text-lead--line-height: 1.75rem;
+	--text-intro: 1.25rem;
+	--text-intro--line-height: 1.875rem;
+	--text-section: 1.125rem;
+	--text-section--line-height: 1.5rem;
+	--text-title: 2rem;
+	--text-title--line-height: 2.5rem;
+	/* Landing page: display sizes above the app's title, for a desktop
+	   screen. headline 48 (section titles), hero 80 (the h1). Only through
+	   type-headline / type-hero, which start at text-title on phones */
+	--text-headline: 3rem;
+	--text-headline--line-height: 1.05;
+	--text-hero: 5rem;
+	--text-hero--line-height: 0.95;
+	/* Corners, a bit uneven like drawn by hand (horizontal / vertical radius
+	   per corner): cards ~20, pill for buttons, chips and circles (radii
+	   larger than the box shrink to fit, so it stays round) */
+	--radius-*: initial;
+	--radius-card: 1.75rem 1rem 1.5rem 0.875rem / 0.875rem 1.5rem 1rem 1.75rem;
+	--radius-pill: 2rem 1.625rem 2.25rem 1.75rem / 1.75rem 2.25rem 1.625rem 2rem;
+	/* Landing page: the card corner doubled, for the big colored panels and
+	   the closing card (a 20 px corner looks sharp on a 700 px panel) */
+	--radius-panel: 3.5rem 2rem 3rem 1.75rem / 1.75rem 3rem 2rem 3.5rem;
+	/* Things that float over a photo or screenshot (mood cards over the phone) */
+	--shadow-float: 0 4px 12px rgb(0 0 0 / 0.12);
+	/* Self-hosted by @nuxt/fonts (nuxt.config): Bricolage Grotesque for titles,
+	   Satoshi for everything else */
+	--font-sans: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+	--font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* One look everywhere: cream page, ink text */
+@layer base {
+	html {
+		@apply scroll-pt-28 bg-cream font-sans text-ink antialiased motion-safe:scroll-smooth;
+		/* No gray tap flash on mobile: the press shrink is the feedback */
+		-webkit-tap-highlight-color: transparent;
+	}
+	/* Tailwind v4 gives buttons the default cursor: every button gets the hand */
+	button:not(:disabled),
+	[role="button"]:not(:disabled) {
+		cursor: pointer;
+	}
+}
+
+/* Landing page: 120 px side gutter at 1440 px wide, less on smaller screens */
+:root {
+	--gutter: clamp(1.25rem, 8.34vw, 7.5rem);
+}
+
+/* Landing page: content column, 1200 px between the gutters */
+@utility wrap {
+	@apply mx-auto w-full max-w-[calc(75rem+2*var(--gutter))] px-(--gutter);
+}
+
+/* Hover and press for the whole page: hover grows a little, a press shrinks
+   (quick in, soft back). Never a color change or shadow. Tailwind's hover:
+   only fires with a mouse, so touch never gets stuck grown.
+   - hover-grow: buttons, chips, tiles
+   - hover-grow-card: less, for cards (a wide card would jump)
+   - press-card: only the press, when the element should not grow (FAQ rows) */
+@utility hover-grow {
+	@apply transition-[color,background-color,scale] duration-300 ease-out not-disabled:hover:scale-105 not-disabled:active:scale-95 not-disabled:active:duration-100 motion-reduce:transition-none;
+}
+@utility hover-grow-card {
+	@apply transition-[scale] duration-300 ease-out hover:scale-102 active:scale-98 active:duration-100 motion-reduce:transition-none;
+}
+@utility press-card {
+	@apply transition-[scale] duration-300 ease-out active:scale-98 active:duration-100 motion-reduce:transition-none;
+}
+
+/* Type: the heading styles, everything else is plain text sizes
+   (styleguide "Type"). type-title: panel titles, the footer's name.
+   type-section: small headings (cards, FAQ questions, footer columns) */
+@utility type-title {
+	@apply font-display text-title font-bold text-ink;
+}
+@utility type-section {
+	@apply font-display text-section font-bold text-ink;
+}
+/* Landing page: section titles and the hero's h1. The app's title size on
+   phones, bigger from md / lg */
+@utility type-headline {
+	@apply font-display text-title font-bold tracking-tight text-balance text-ink md:text-headline;
+}
+@utility type-hero {
+	@apply font-display text-title font-bold tracking-tight text-ink sm:text-headline lg:text-hero;
+}
+/* Rows that scroll sideways without showing a scrollbar */
+@utility scrollbar-none {
+	scrollbar-width: none;
+}
+
+/* Chip: pill toggle or small label. Clickable ones add hover-grow (not
+   built in: the chips on this page are static) */
+@utility chip {
+	@apply flex h-11 shrink-0 items-center justify-center gap-2 rounded-pill bg-paper px-4 text-sm font-bold whitespace-nowrap text-ink transition-[color,background-color,scale] duration-300 focus-visible:outline-2 focus-visible:outline-ink;
+}
