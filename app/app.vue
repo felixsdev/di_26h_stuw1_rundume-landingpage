@@ -1,4 +1,13 @@
 <template>
-	<h1>Hello World!</h1>
-	<a href="https://app.rundume.ch">Open the Rundume app</a>
+	<SiteNav />
+	<main>
+		<HomeHero />
+		<HomeHobbys />
+		<HomeFinden />
+		<HomeErstellen />
+		<HomeVertrauen />
+		<HomeFaq />
+		<HomeAbschluss />
+	</main>
+	<SiteFooter />
 </template>
