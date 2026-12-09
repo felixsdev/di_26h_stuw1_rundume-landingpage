@@ -10,7 +10,6 @@ export const appLinks = {
 };
 
 export const sectionLinks = [
-	{ label: "So geht's", href: "#so-gehts" },
 	{ label: "Entdecken", href: "#entdecken" },
 	{ label: "Aktivität erstellen", href: "#erstellen" },
 	{ label: "Sicherheit", href: "#sicherheit" },
