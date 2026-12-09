@@ -5,6 +5,8 @@ Branding-only landing page for the Rundume app (app.rundume.ch, separate repo). 
 ## Gotchas
 
 - Static only: no server routes, no runtime variables. Response headers (security, noindex until launch) live in `public/_headers`, not in `routeRules`.
+- Look: follow the app's styleguide (`../di_26h_stuw1_rundume/docs/STYLEGUIDE.md`). Tokens and utilities in `app/assets/css/main.css` come from the app's, values unchanged; landing-only ones are marked there.
+- Icons: only the app's hand-drawn SVGs, copied from `../di_26h_stuw1_rundume/app/assets/icons/`, and only the ones in use. With no server, Nuxt Icon puts every icon into the client bundle (256 KB limit, the build fails above it): small ones go in `app/assets/icons/` (`nav:`, `mood:`, `dot:`). The category drawings are too big for that: static files in `public/icons/categories/`, drawn as a CSS mask (`Hobbys.vue`).
 
 ## Workflow
 
