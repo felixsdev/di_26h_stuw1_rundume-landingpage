@@ -56,6 +56,8 @@
 	--radius-panel: 3.5rem 2rem 3rem 1.75rem / 1.75rem 3rem 2rem 3.5rem;
 	/* Things that float over a photo or screenshot (mood cards over the phone) */
 	--shadow-float: 0 4px 12px rgb(0 0 0 / 0.12);
+	/* Under the header once the page is scrolled (SiteNav) */
+	--shadow-header: 0 2px 8px rgb(0 0 0 / 0.06);
 	/* Self-hosted by @nuxt/fonts (nuxt.config): Bricolage Grotesque for titles,
 	   Satoshi for everything else */
 	--font-sans: "Satoshi", ui-sans-serif, system-ui, sans-serif;
