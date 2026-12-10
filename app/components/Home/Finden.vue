@@ -44,7 +44,8 @@ const panels = [
 			<div
 				class="mt-16 grid grid-cols-[repeat(auto-fit,minmax(min(100%,26rem),1fr))] gap-6"
 			>
-				<!-- The phone sticks out at the bottom and is cut off -->
+				<!-- The phone sticks out at the bottom and is cut off. Smaller on
+				     phones, so its sides fit in the panel -->
 				<article
 					v-for="panel in panels"
 					:key="panel.title"
@@ -69,7 +70,7 @@ const panels = [
 						</ul>
 					</div>
 					<UiPhone
-						class="mx-auto mt-10 shrink-0"
+						class="mx-auto mt-10 shrink-0 max-sm:[zoom:0.8]"
 						:src="panel.screen"
 						:alt="panel.alt"
 						:width="320"

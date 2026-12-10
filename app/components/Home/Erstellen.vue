@@ -29,9 +29,10 @@ const points = [
 		<div
 			class="wrap flex flex-col-reverse items-start gap-14 py-18 md:py-24 xl:flex-row xl:items-center xl:gap-20 xl:py-30"
 		>
-			<!-- 560 × 640, phone and mood cards placed as in the design -->
+			<!-- 560 × 640, phone and mood cards placed as in the design, scaled
+			     down to the content width on phones -->
 			<div
-				class="relative h-160 w-140 shrink-0 self-center overflow-hidden rounded-panel bg-peach max-sm:[zoom:0.6]"
+				class="relative h-160 w-140 shrink-0 self-center overflow-hidden rounded-panel bg-peach max-sm:[zoom:0.47] min-[375px]:max-sm:[zoom:0.55] min-[414px]:max-sm:[zoom:0.6]"
 				aria-hidden="true"
 			>
 				<UiPhone

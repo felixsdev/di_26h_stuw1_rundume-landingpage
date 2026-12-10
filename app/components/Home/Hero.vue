@@ -17,9 +17,10 @@
 			</div>
 
 			<!-- Chummli doing a handstand next to the phone: a 500 × 514 box, the
-		     parts placed and turned as in the design, scaled down below xl -->
+		     parts placed and turned as in the design, scaled down below xl
+		     (to the content width on phones) -->
 			<div
-				class="relative h-[514px] w-[500px] shrink-0 [zoom:0.62] sm:[zoom:0.85] xl:mt-8 xl:[zoom:1]"
+				class="relative h-[514px] w-[500px] shrink-0 [zoom:0.52] min-[375px]:[zoom:0.62] sm:[zoom:0.85] xl:mt-8 xl:[zoom:1]"
 			>
 				<!-- The drawing is stored upside down -->
 				<img
