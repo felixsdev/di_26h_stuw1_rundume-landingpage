@@ -10,3 +10,4 @@ Wrangler configuration: https://developers.cloudflare.com/workers/wrangler/confi
 Nuxt Fonts: https://fonts.nuxt.com
 Nuxt Icon: https://github.com/nuxt/icon
 Tailwind CSS: https://tailwindcss.com/docs
+GSAP: https://gsap.com/docs/v3/
