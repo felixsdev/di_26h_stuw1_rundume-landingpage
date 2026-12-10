@@ -6,12 +6,12 @@
 			<div
 				class="flex max-w-150 flex-col items-start gap-7 self-start xl:self-center"
 			>
-				<h1 class="type-hero">Zämme isches<br />schöner.</h1>
-				<p class="max-w-135 text-intro text-muted">
+				<h1 data-fade class="type-hero">Zämme isches<br />schöner.</h1>
+				<p data-fade class="max-w-135 text-intro text-muted">
 					Neue Leute treffen – beim Machen. Egal ob ruhig, temperamentvoll oder
 					herausfordernd: Tritt Aktivitäten bei oder erstelle deine eigenen.
 				</p>
-				<UiButton :href="appLinks.register" variant="primary"
+				<UiButton data-fade :href="appLinks.register" variant="primary"
 					>Jetzt mitmachen</UiButton
 				>
 			</div>
@@ -20,6 +20,7 @@
 		     parts placed and turned as in the design, scaled down below xl
 		     (to the content width on phones) -->
 			<div
+				data-fade
 				class="relative h-[514px] w-[500px] shrink-0 [zoom:0.52] min-[375px]:[zoom:0.62] sm:[zoom:0.85] xl:mt-8 xl:[zoom:1]"
 			>
 				<!-- The drawing is stored upside down -->

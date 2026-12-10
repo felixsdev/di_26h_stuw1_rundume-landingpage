@@ -32,6 +32,7 @@ const points = [
 			<!-- 560 × 640, phone and mood cards placed as in the design, scaled
 			     down to the content width on phones -->
 			<div
+				data-fade
 				class="relative h-160 w-140 shrink-0 self-center overflow-hidden rounded-panel bg-peach max-sm:[zoom:0.47] min-[375px]:max-sm:[zoom:0.55] min-[414px]:max-sm:[zoom:0.6]"
 				aria-hidden="true"
 			>
@@ -73,7 +74,7 @@ const points = [
 				/>
 			</div>
 
-			<div class="flex max-w-140 flex-col items-start gap-7">
+			<div data-fade class="flex max-w-140 flex-col items-start gap-7">
 				<h2 class="type-headline">
 					Du hast nichts Passendes gefunden? Starte es einfach selbst.
 				</h2>

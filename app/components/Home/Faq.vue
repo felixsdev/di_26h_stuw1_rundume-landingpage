@@ -32,7 +32,7 @@ const questions = [
 		<div
 			class="wrap flex flex-wrap items-start gap-x-20 gap-y-12 py-18 md:py-24 xl:py-30"
 		>
-			<div class="flex w-95 max-w-full flex-col gap-4">
+			<div data-fade class="flex w-95 max-w-full flex-col gap-4">
 				<h2 class="type-headline">Gut zu wissen.</h2>
 				<p class="max-w-90 text-lead text-muted">
 					Noch etwas unklar? Schreib uns, wir antworten persönlich.
@@ -46,6 +46,7 @@ const questions = [
 				<details
 					v-for="(item, index) in questions"
 					:key="item.question"
+					data-fade
 					name="faq"
 					class="group rounded-card bg-paper"
 					:open="index === 0"

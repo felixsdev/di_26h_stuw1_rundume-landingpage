@@ -37,6 +37,7 @@ const cards = [
 	<section id="sicherheit" class="bg-paper">
 		<div class="wrap py-18 md:py-24 xl:py-30">
 			<div
+				data-fade
 				class="mx-auto flex max-w-190 flex-col items-center gap-4 text-center"
 			>
 				<h2 class="type-headline">Damit du dich wohl fühlst.</h2>
@@ -49,7 +50,7 @@ const cards = [
 			<ul
 				class="mt-14 grid grid-cols-[repeat(auto-fit,minmax(min(100%,15rem),1fr))] gap-6"
 			>
-				<li v-for="card in cards" :key="card.title">
+				<li v-for="card in cards" :key="card.title" data-fade>
 					<component
 						:is="card.href ? 'a' : 'div'"
 						:href="card.href"
@@ -71,7 +72,7 @@ const cards = [
 				</li>
 			</ul>
 
-			<p class="mt-14 text-center">
+			<p data-fade class="mt-14 text-center">
 				<a
 					:href="appLinks.safety"
 					class="inline-flex min-h-11 items-center gap-2 text-lead font-bold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-ink"

@@ -11,7 +11,10 @@ const tilts = ["-rotate-1", "rotate-[0.5deg]", "rotate-1", "-rotate-[0.5deg]"];
 	     twice, the second copy hidden from screen readers. Paused on hover;
 	     with reduced motion it stands still and scrolls by hand instead -->
 	<section id="so-gehts" class="overflow-hidden bg-cream pb-18 md:pb-24">
-		<div class="motion-reduce:scrollbar-none motion-reduce:overflow-x-auto">
+		<div
+			data-fade
+			class="motion-reduce:scrollbar-none motion-reduce:overflow-x-auto"
+		>
 			<div
 				class="flex w-max animate-marquee hover:[animation-play-state:paused] motion-reduce:animate-none"
 			>

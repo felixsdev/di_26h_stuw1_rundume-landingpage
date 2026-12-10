@@ -86,6 +86,15 @@
 	}
 }
 
+/* Landing page: what fades in on scroll (plugins/fade.client.ts) starts
+   hidden, so it doesn't flash before the script runs. Only with JS (without
+   it everything shows) and without reduced motion (then nothing moves) */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+	[data-fade] {
+		opacity: 0;
+	}
+}
+
 /* Landing page: 120 px side gutter at 1440 px wide, less on smaller screens */
 :root {
 	--gutter: clamp(1.25rem, 8.34vw, 7.5rem);

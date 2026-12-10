@@ -32,6 +32,7 @@ const panels = [
 	<section id="entdecken" class="bg-paper">
 		<div class="wrap py-18 md:py-24 xl:py-30">
 			<div
+				data-fade
 				class="mx-auto flex max-w-190 flex-col items-center gap-4 text-center"
 			>
 				<h2 class="type-headline">Zwei Wege zum Finden.</h2>
@@ -49,6 +50,7 @@ const panels = [
 				<article
 					v-for="panel in panels"
 					:key="panel.title"
+					data-fade
 					class="flex h-180 flex-col overflow-hidden rounded-panel"
 					:class="panel.background"
 				>
