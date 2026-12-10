@@ -22,13 +22,14 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
 		class="sticky top-0 z-10 bg-cream transition-shadow duration-300 ease-out motion-reduce:transition-none"
 		:class="scrolled && 'shadow-header'"
 	>
-		<div class="wrap flex items-center justify-between gap-6 py-5">
-			<!-- The app's logo (its AppLogo): Chummli as he is, the app's
+		<div class="wrap flex items-center justify-between gap-3 py-5 sm:gap-6">
+			<!-- The app's logo (its AppLogo), smaller on phones so it fits next
+			     to the button: Chummli as he is, the app's
 			     public/chummli/koerper.webp recoloured to the pink of the dots
 			     (--color-pink, also in the hero), and the name, sized in em by the type -->
 			<a
 				href="/"
-				class="inline-flex items-center gap-[0.3em] font-display text-title font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+				class="inline-flex items-center gap-[0.3em] font-display text-intro font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink sm:text-title"
 			>
 				<img
 					src="/chummli/koerper.webp"
@@ -51,7 +52,11 @@ onBeforeUnmount(() => window.removeEventListener("scroll", onScroll));
 					</li>
 				</ul>
 			</nav>
-			<UiButton :href="appLinks.home" variant="primary">Webapp öffnen</UiButton>
+			<!-- Shorter on phones, so it stays on one line -->
+			<UiButton :href="appLinks.home" variant="primary" class="shrink-0"
+				><span class="sm:hidden">App öffnen</span
+				><span class="max-sm:hidden">Webapp öffnen</span></UiButton
+			>
 		</div>
 	</header>
 </template>
